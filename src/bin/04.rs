@@ -16,7 +16,6 @@ pub fn part_one(input: &str) -> Option<u64> {
                 let current = l.chars().nth(pos as usize).unwrap();
                 if c != current && current != '?' && c != '?' {
                     k += 1;
-                    i = 1;
                     start = -1;
                     steps = Vec::new();
                     break;
@@ -32,7 +31,7 @@ pub fn part_one(input: &str) -> Option<u64> {
         }
         res + k
     });
-    println!("{somme}");
+   // println!("{somme}");
     Some(somme as u64)
 }
 
@@ -50,7 +49,6 @@ pub fn part_two(input: &str) -> Option<u64> {
             let current = line.chars().nth(pos as usize).unwrap();
             if c != current && current != '?' && c != '?' {
                 k += 1;
-                i = 1;
                 start = -1;
                 steps = Vec::new();
                 break;
@@ -64,7 +62,7 @@ pub fn part_two(input: &str) -> Option<u64> {
         i = 1;
         start += 1;
     }
-    println!("{k}");
+   // println!("{k}");
     Some(k as u64)
 }
 
