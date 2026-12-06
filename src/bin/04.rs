@@ -1,5 +1,3 @@
-use std::println;
-
 advent_of_code::solution!(4);
 
 pub fn part_one(input: &str) -> Option<u64> {
@@ -31,7 +29,7 @@ pub fn part_one(input: &str) -> Option<u64> {
         }
         res + k
     });
-   // println!("{somme}");
+    // println!("{somme}");
     Some(somme as u64)
 }
 
@@ -62,7 +60,7 @@ pub fn part_two(input: &str) -> Option<u64> {
         i = 1;
         start += 1;
     }
-   // println!("{k}");
+    // println!("{k}");
     Some(k as u64)
 }
 
